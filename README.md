@@ -15,13 +15,13 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 
 ## 🛠️ Skills & Technologies
 
-\<div align="center">
+<div align="center">
 
 ### 💻 Programming Skills
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,bash](https://skillicons.dev/icons?i=python,js,bash)" />
-\</p>
+<p align="center">
+  &#x20; <img src="[https://skillicons.dev/icons?i=python,js,bash](https://skillicons.dev/icons?i=python,js,bash)" />
+</p>
 
 ### 🔐 Cybersecurity Skills
 
