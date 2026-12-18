@@ -51,22 +51,31 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,azure,docker" />
   <img src="https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white" /> 
-  <img src=https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white" />
 </p>
 
 ### 🐧 Operating Systems
 
 <p align="center">
-&#x20; \<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows)" />
+  <img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows" />
 </p>
 
 ### 🧰 Cybersecurity Tools
 
-<p align="center">   <img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge\&logo=nmap\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge\&logo=metasploit\&logoColor=white)" />   <img src="[https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white)" />   <img src="[https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge\&logo=virtualbox\&logoColor=white)" /> </p>
+<p align="center">   
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white" />   
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge\&logo=nmap\&logoColor=white)" />   
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge\&logo=metasploit\&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge\&logo=owasp\&logoColor=white" />   
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge\&logo=virtualbox\&logoColor=white" /> 
+</p>
 
 ### 🎯 Cybersecurity Learning Platforms
 
-<p align="center">   <img src="[https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=white)" />   <img src="[https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge\&logo=hackthebox\&logoColor=black)" /> </p>
+<p align="center">   
+  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge\&logo=tryhackme\&logoColor=white)" />    
+</p>
 
 </div>
 
@@ -90,17 +99,17 @@ A cybersecurity project focused on building a collection of useful security tool
 
 <div align="center">
 
-<a href="[https://github.com/zain-ul-abdin-cysy](https://github.com/zain-ul-abdin-cysy)">   
-<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> 
+<a href="https://github.com/zain-ul-abdin-cysy">   
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white" /> 
 </a> 
-<a href="[https://www.linkedin.com/in/zainulabdin-cysy](https://www.linkedin.com/in/zainulabdin-cysy)">
-<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> 
+<a href="https://www.linkedin.com/in/zainulabdin-cysy">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white" /> 
 </a> 
 <a href="mailto\:a07470365\@gmail.com"> 
-<img src="[https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> 
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white" /> 
 </a> 
-<a href="[http://zain-ul-abdin-cysy.vercel.app/](http://zain-ul-abdin-cysy.vercel.app/)">   
-<img src="[https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)" /> 
+<a href="http://zain-ul-abdin-cysy.vercel.app/">   
+<img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white" /> 
 </a>
 
 </div>
