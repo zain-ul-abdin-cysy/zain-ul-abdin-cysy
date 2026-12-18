@@ -2,7 +2,7 @@
 
 ### 🔐 Cybersecurity Enthusiast | Network Security | Cloud Security
 
-I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Security, Ethical Hacking, and Information Security**. I enjoy exploring security technologies, building practical tools, solving security challenges, and continuously improving my technical skills.
+I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Security, and Information Security**. I enjoy exploring security technologies, building practical tools, solving security challenges, and continuously improving my technical skills.
 
 - 🌍 Based in **Pakistan**
 - 🖥️ Portfolio: [Visit My Website](http://zain-ul-abdin-cysy.vercel.app/)
@@ -16,23 +16,21 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 ## 🛠️ Skills & Technologies
 
 <div align="center">
-
-### 💻 Programming Skills
-
-<p align="center">
-  &#x20; <img src="[https://skillicons.dev/icons?i=python,js,bash](https://skillicons.dev/icons?i=python,js,bash)" />
-</p>
+  ### 💻 Programming Skills
+  <p align="center">
+    <img src="https://skillicons.dev/icons?i=js,py,bash" />
+  </p>
 
 ### 🔐 Cybersecurity Skills
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge\&logo=cisco\&logoColor=white)" />
+<p align="center">
+<img src="[https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge\&logo=cisco\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)" />
-&#x20; \<img src="[https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Information_Security-006400?style=for-the-badge&logo=securityscorecard&logoColor=white](https://img.shields.io/badge/Information_Security-006400?style=for-the-badge\&logo=securityscorecard\&logoColor=white)" />
-\</p>
+<img src="[https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
+<img src="[https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)" />
+<img src="[https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)" />
+<img src="[https://img.shields.io/badge/Information_Security-006400?style=for-the-badge&logo=securityscorecard&logoColor=white](https://img.shields.io/badge/Information_Security-006400?style=for-the-badge\&logo=securityscorecard\&logoColor=white)" />
+</p>
 
 ### 🌐 Networking Skills
 
