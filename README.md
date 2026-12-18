@@ -37,27 +37,27 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 ### 🌐 Networking Skills
 
 <p align="center">
-&#x20; <img src="https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white" />
-&#x20; <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=internetexplorer\&logoColor=white" />
-&#x20; <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge\&logo=google\&logoColor=white" />
-&#x20; <img src="https://img.shields.io/badge/HTTP%2FHTTPS-FF6F00?style=for-the-badge\&logo=letsencrypt\&logoColor=white" />
-&#x20; <img src="[https://img.shields.io/badge/Firewalls-CC0000?style=for-the-badge&logo=fortinet&logoColor=white](https://img.shields.io/badge/Firewalls-CC0000?style=for-the-badge\&logo=fortinet\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/VPN-008080?style=for-the-badge&logo=wireguard&logoColor=white](https://img.shields.io/badge/VPN-008080?style=for-the-badge\&logo=wireguard\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/Network_Traffic_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Network_Traffic_Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />
+  <img src="https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=internetexplorer\&logoColor=white" />
+  <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge\&logo=google\&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTTP%2FHTTPS-FF6F00?style=for-the-badge\&logo=letsencrypt\&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firewalls-CC0000?style=for-the-badge\&logo=fortinet\&logoColor=white" />
+  <img src="https://img.shields.io/badge/VPN-008080?style=for-the-badge\&logo=wireguard\&logoColor=white" />
+  <img src="https://img.shields.io/badge/Network_Traffic_Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white" />
 </p>
 
 ### ☁️ Cloud & Infrastructure
 
 <p align="center">
-&#x20; <img src="[https://skillicons.dev/icons?i=aws,azure,docker](https://skillicons.dev/icons?i=aws,azure,docker)" />
-&#x20; <img src="[https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white](https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white)" />
+  <img src="https://skillicons.dev/icons?i=aws,azure,docker" />
+  <img src="https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white" /> 
+  <img src=https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white" />
 </p>
 
 ### 🐧 Operating Systems
 
 <p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=linux,kali,ubuntu,windows](https://skillicons.dev/icons?i=linux,kali,ubuntu,windows)" />
+&#x20; \<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows)" />
 </p>
 
 ### 🧰 Cybersecurity Tools
