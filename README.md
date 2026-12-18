@@ -34,15 +34,13 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
   <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
 </p>
 
-</p>
-
 ### 🌐 Networking Skills
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge&logo=internetexplorer&logoColor=white](https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=internetexplorer\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/DNS-4285F4?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/DNS-4285F4?style=for-the-badge\&logo=google\&logoColor=white)" />
-&#x20; <img src="[https://img.shields.io/badge/HTTP%2FHTTPS-FF6F00?style=for-the-badge&logo=letsencrypt&logoColor=white](https://img.shields.io/badge/HTTP%2FHTTPS-FF6F00?style=for-the-badge\&logo=letsencrypt\&logoColor=white)" />
+&#x20; <img src="https://img.shields.io/badge/Computer_Networking-0078D4?style=for-the-badge\&logo=cisco\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/TCP%2FIP-00599C?style=for-the-badge\&logo=internetexplorer\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/DNS-4285F4?style=for-the-badge\&logo=google\&logoColor=white" />
+&#x20; <img src="https://img.shields.io/badge/HTTP%2FHTTPS-FF6F00?style=for-the-badge\&logo=letsencrypt\&logoColor=white" />
 &#x20; <img src="[https://img.shields.io/badge/Firewalls-CC0000?style=for-the-badge&logo=fortinet&logoColor=white](https://img.shields.io/badge/Firewalls-CC0000?style=for-the-badge\&logo=fortinet\&logoColor=white)" />
 &#x20; <img src="[https://img.shields.io/badge/VPN-008080?style=for-the-badge&logo=wireguard&logoColor=white](https://img.shields.io/badge/VPN-008080?style=for-the-badge\&logo=wireguard\&logoColor=white)" />
 &#x20; <img src="[https://img.shields.io/badge/Network_Traffic_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Network_Traffic_Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />
