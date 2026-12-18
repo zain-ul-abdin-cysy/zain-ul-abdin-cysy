@@ -26,7 +26,7 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 ### 🔐 Cybersecurity Skills
 
 <p align="center">
-<img src="[https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Network_Security-00599C?style=for-the-badge\&logo=cisco\&logoColor=white)" />
+<img src="![Static Badge](https://img.shields.io/badge/Network_Security-00599C)" />
 <img src="[https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
 <img src="[https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
 <img src="[https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)" />
