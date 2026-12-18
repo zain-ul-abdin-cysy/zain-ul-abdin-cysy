@@ -26,12 +26,14 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 ### 🔐 Cybersecurity Skills
 
 <p align="center">
-<img src="![Static Badge](https://img.shields.io/badge/Network_Security-00599C)" />
-<img src="[https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical_Hacking-FF0000?style=for-the-badge\&logo=kalilinux\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge&logo=hackthebox&logoColor=9FEF00](https://img.shields.io/badge/Penetration_Testing-000000?style=for-the-badge\&logo=hackthebox\&logoColor=9FEF00)" />
-<img src="[https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge&logo=shieldsdotio&logoColor=white](https://img.shields.io/badge/Security_Engineering-4B0082?style=for-the-badge\&logo=shieldsdotio\&logoColor=white)" />
-<img src="[https://img.shields.io/badge/Information_Security-006400?style=for-the-badge&logo=securityscorecard&logoColor=white](https://img.shields.io/badge/Information_Security-006400?style=for-the-badge\&logo=securityscorecard\&logoColor=white)" />
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
+</p>
+
 </p>
 
 ### 🌐 Networking Skills
