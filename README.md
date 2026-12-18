@@ -49,7 +49,9 @@ I'm a cybersecurity enthusiast passionate about **Network Security, Cloud Securi
 ### ☁️ Cloud & Infrastructure
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker" />
+  <img src="https://img.shields.io/badge/Amazon_AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Cloud_Security-232F3E?style=for-the-badge\&logo=icloud\&logoColor=white" /> 
   <img src="https://img.shields.io/badge/Cloud_Infrastructure-4285F4?style=for-the-badge\&logo=googlecloud\&logoColor=white" />
 </p>
@@ -116,39 +118,6 @@ A cybersecurity project focused on building a collection of useful security tool
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=zain-ul-abdin-cysy&show_icons=true&count_private=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=zain-ul-abdin-cysy\&show_icons=true\&count_private=true\&theme=tokyonight\&hide_border=true)" />
-
-<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=zain-ul-abdin-cysy&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=zain-ul-abdin-cysy\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-
-<img width="70%" src="[https://streak-stats.demolab.com?user=zain-ul-abdin-cysy&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=zain-ul-abdin-cysy\&theme=tokyonight\&hide_border=true)" />
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=zain-ul-abdin-cysy&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=zain-ul-abdin-cysy\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
-
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=zain-ul-abdin-cysy&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=zain-ul-abdin-cysy\&theme=tokyo-night\&hide_border=true)" />
-
-</div>
-
----
 
 <div align="center">
 
